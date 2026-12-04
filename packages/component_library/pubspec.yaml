@@ -10,13 +10,13 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: ^0.20.2
-  flutter_svg: ^2.0.7
-  auto_size_text: ^3.0.0-nullsafety.0
+  flutter_svg: ^2.5.1
+  auto_size_text: ^3.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  mocktail: ^1.0.3
+  mocktail: ^1.0.5
   test: ^1.16.8
   flutter_lints: ^6.0.0
 

@@ -7,7 +7,7 @@ environment:
 dependencies:
   component_library:
     path: ../../component_library
-  flutter_bloc: ^9.1.0
+  flutter_bloc: ^9.1.2
   intl: ^0.20.2
 
   flutter:
@@ -25,8 +25,8 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  bloc_test: ^10.0.0
-  mockito: ^5.2.0
+  bloc_test: ^10.0.1
+  mockito: ^5.6.4
   test: ^1.16.8
   flutter_lints: ^6.0.0
 

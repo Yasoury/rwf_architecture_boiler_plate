@@ -14,10 +14,10 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
-  go_router: ^17.1.0
-  cupertino_icons: ^1.0.2
-  flutter_native_splash: ^2.3.10
-  flutter_launcher_icons: ^0.14.3
+  go_router: ^18.1.5
+  cupertino_icons: ^2.0.0
+  flutter_native_splash: ^2.4.8
+  flutter_launcher_icons: ^0.14.4
 
   monitoring:
     path: packages/monitoring

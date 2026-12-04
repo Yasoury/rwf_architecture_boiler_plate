@@ -3,7 +3,7 @@ import 'package:form_fields/form_fields.dart';
 
 class PasswordConfirmation
     extends FormzInput<String, PasswordConfirmationValidationError>
-    with EquatableMixin {
+    with Equatable {
   const PasswordConfirmation.unvalidated([
     super.value = '',
   ])  : password = const Password.unvalidated(),

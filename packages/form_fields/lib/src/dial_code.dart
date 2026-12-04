@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 import 'package:formz/formz.dart';
 
 class DialCode extends FormzInput<String, DialCodeValidationError>
-    with EquatableMixin {
+    with Equatable {
   const DialCode.unvalidated([
     super.value = '',
   ]) : super.pure();

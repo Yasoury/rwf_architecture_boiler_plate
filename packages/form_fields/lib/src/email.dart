@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 import 'package:formz/formz.dart';
 
 class Email extends FormzInput<String, EmailValidationError>
-    with EquatableMixin {
+    with Equatable {
   const Email.unvalidated([
     super.value = '',
   ])  : isAlreadyRegistered = false,

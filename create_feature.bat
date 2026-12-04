@@ -150,7 +150,7 @@ mkdir packages\features\%PACKAGE_NAME%\lib\src\l10n
     echo   component_library:
     echo     path: ../../component_library
     echo.
-    echo   flutter_bloc: ^^8.1.5
+    echo   flutter_bloc: ^^9.1.2
     echo   flutter:
     echo     sdk: flutter
     echo.
@@ -158,14 +158,14 @@ mkdir packages\features\%PACKAGE_NAME%\lib\src\l10n
     echo     sdk: flutter
     echo   intl: ^^0.20.2
     echo.
-    echo   equatable: ^^2.0.5
+    echo   equatable: ^^3.0.0
     echo.
     echo dev_dependencies:
     echo   flutter_test:
     echo     sdk: flutter
-    echo   mocktail: ^^1.0.3
+    echo   mocktail: ^^1.0.5
     echo   test: ^^1.16.8
-    echo   flutter_lints: ^^4.0.0
+    echo   flutter_lints: ^^6.0.0
     echo.
     echo flutter:
     echo   generate: true

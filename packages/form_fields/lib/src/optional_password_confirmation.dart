@@ -7,7 +7,7 @@ import 'package:form_fields/form_fields.dart';
 /// be changed, such as in the update profile screen.
 class OptionalPasswordConfirmation
     extends FormzInput<String, OptionalPasswordConfirmationValidationError>
-    with EquatableMixin {
+    with Equatable {
   const OptionalPasswordConfirmation.unvalidated([
     super.value = '',
   ])  : password = const OptionalPassword.unvalidated(),

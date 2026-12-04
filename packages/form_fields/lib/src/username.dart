@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 import 'package:formz/formz.dart';
 
 class Username extends FormzInput<String, UsernameValidationError>
-    with EquatableMixin {
+    with Equatable {
   const Username.unvalidated([
     super.value = '',
   ])  : isAlreadyRegistered = false,

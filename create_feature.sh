@@ -131,7 +131,7 @@ dependencies:
   component_library:
     path: ../../component_library
 
-  flutter_bloc: ^8.1.5
+  flutter_bloc: ^9.1.2
   flutter:
     sdk: flutter
 
@@ -140,14 +140,14 @@ dependencies:
 
   intl: ^0.20.2
 
-  equatable: ^2.0.5
+  equatable: ^3.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  mocktail: ^1.0.3
+  mocktail: ^1.0.5
   test: ^1.16.8
-  flutter_lints: ^4.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   generate: true

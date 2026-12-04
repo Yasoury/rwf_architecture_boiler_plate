@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 import 'package:formz/formz.dart';
 
 class MobileNumber extends FormzInput<String, MobileNumberValidationError>
-    with EquatableMixin {
+    with Equatable {
   const MobileNumber.unvalidated([
     super.value = '',
   ])  : isAlreadyRegistered = false,
