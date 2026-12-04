@@ -1,10 +1,5 @@
-import 'dart:async';
-import 'dart:convert';
-import 'dart:io';
-
 import 'package:component_library/component_library.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:forgot_my_password/forgot_my_password.dart';
 import 'package:go_router/go_router.dart';
@@ -47,7 +42,6 @@ void main() {
     FakeUserRepository userRepository, {
     String initialLocation = AppRoutes.splash,
   }) async {
-    _withholdRiveAssets(tester);
     final appSession = AppSession(
       userRepository: userRepository,
       minimumSplashDuration: _minimumSplash,
@@ -263,38 +257,8 @@ void main() {
   });
 }
 
-/// Rive needs a native library that isn't loaded under `flutter test`, so the
-/// splash animation's file is left loading; every other asset is served as
-/// usual.
-void _withholdRiveAssets(WidgetTester tester) {
-  final assetsDirectory = Platform.environment['UNIT_TEST_ASSETS'];
-
-  tester.binding.defaultBinaryMessenger.setMockMessageHandler(
-    'flutter/assets',
-    (message) {
-      final key = Uri.decodeFull(
-        utf8.decode(
-          message!.buffer.asUint8List(
-            message.offsetInBytes,
-            message.lengthInBytes,
-          ),
-        ),
-      );
-      if (key.endsWith('.riv')) {
-        return Completer<ByteData?>().future;
-      }
-      final asset = File('$assetsDirectory/$key');
-      return Future.value(
-        asset.existsSync()
-            ? ByteData.sublistView(asset.readAsBytesSync())
-            : null,
-      );
-    },
-  );
-}
-
 /// Lets route transitions finish. `pumpAndSettle` can't be used because the
-/// screens contain endless progress and Rive animations.
+/// screens contain endless progress and loading animations.
 Future<void> settle(WidgetTester tester) async {
   for (var i = 0; i < 5; i++) {
     await tester.pump(const Duration(milliseconds: 200));
